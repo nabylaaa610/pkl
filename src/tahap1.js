@@ -1,4 +1,4 @@
-// object
+
 const barang1 = {
     nama: "Laptop",
     kode: "BR001",
