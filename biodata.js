@@ -1,9 +1,9 @@
 const student = {
-    nama: "VANI PERMATASARI",
+    nama: "Nabilah Hazmi",
     umur: 18,
-    jurusan: "RPL 1",
+    jurusan: "Rekayasa Perangkat Lunak ",
     sudahLulus: false,
-    hobi: ["Gaming", "Dengerin Musik", "Rebahan"]
+    hobi: ["Membaca", "Dengerin Musik", "scroll"]
 };
 
 console.log("Nama        : " + student.nama);

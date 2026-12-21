@@ -1,49 +1,50 @@
 const cart = [
     {
-        name: "Mouse",
+        nama: "Mouse",
         price: 120000,
-        qty: 2
-    },
+        qty: 2,
+    }, 
     {
-        name: "Keyboard",
+        nama: "Keyboard",
         price: 250000,
-        qty: 1
+        qty: 1,
     },
     {
-        name: "Flashdisk",
+        nama: "Flashdisk",
         price: 90000,
-        qty: 2
-    },
+        qty: 3,
+    }
 ];
 
-let totalBelanja = 0;
+let totalBelanja = 0; 
 
 for (let i = 0; i < cart.length; i++) {
 
-    let subtotal = cart[i].price * cart[i].qty;
+    let subtotal = cart[i].price * cart[i].qty; 
 
-    totalBelanja += subtotal;
-
-    console.log(cart[i].name);
+    console.log(cart[i].nama); 
     console.log(
         cart[i].price + " x " +
         cart[i].qty + " = " + subtotal
     );
-
-    console.log("");
+    
+    console.log("")
+    totalBelanja += subtotal; 
 }
 
-let diskon = 0;
+let diskon = 0; 
 
 if (totalBelanja > 500000) {
-    diskon = totalBelanja * 0.10;
+    diskon = totalBelanja * 10 / 100;
 } else {
     diskon = 0;
 }
 
+// Menghitung total bayar
 let totalBayar = totalBelanja - diskon;
 
-console.log("--------------------");
+// Menampilkan hasil
+console.log("====================");
 console.log("Total Belanja : " + totalBelanja);
 console.log("Diskon : " + diskon);
 console.log("Total Bayar : " + totalBayar);

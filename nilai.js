@@ -7,5 +7,4 @@ for (let i = 0; i < nilai.length; i++) {
     } else {
         console.log("Nilai " + nilai[i] + " -> Tidak Lulus");
     }
-
 }
